@@ -1,0 +1,1 @@
+I use main for finished code and separate short-lived feature branches
