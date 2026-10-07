@@ -1,1 +1,2 @@
-# Devops-repo (IT Högskolan)
+# Devops-repo (ITHS)
+
