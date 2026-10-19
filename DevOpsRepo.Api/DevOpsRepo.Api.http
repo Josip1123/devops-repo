@@ -1,6 +1,0 @@
-@DevOpsRepo.Api_HostAddress = http://localhost:5218
-
-GET {{DevOpsRepo.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
