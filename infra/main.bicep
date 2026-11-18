@@ -73,6 +73,3 @@ module alerts 'modules/alerts.bicep' = {
 
 output appServiceUrl string = appService.outputs.appServiceUrl
 output registryLoginServer string = containerRegistry.outputs.loginServer
-
-output appServiceUrl string = appService.outputs.appServiceUrl
-output registryLoginServer string = containerRegistry.outputs.loginServer
