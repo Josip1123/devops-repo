@@ -7,6 +7,7 @@ RUN npm ci
 COPY src/ src/
 
 # The commit the image is built from, shown by /health. Passed in with --build-arg.
+# Added comment
 ARG COMMIT
 RUN echo "$COMMIT" > src/commit.txt
 
