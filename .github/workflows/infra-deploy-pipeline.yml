@@ -1,9 +1,11 @@
+
 name: Infra and Deploy Pipeline
 
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
     paths-ignore:
       - "**.md"
       - "docs/**"
@@ -16,14 +18,17 @@ jobs:
   infra:
     name: Infrastructure
     runs-on: ubuntu-latest
+
     permissions:
       id-token: write
       contents: read
+
     env:
       AZURE_RESOURCE_GROUP: ${{ vars.AZURE_RESOURCE_GROUP }}
+
     steps:
       - name: Check Out the Code
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 
       - name: Log In to Azure
         uses: azure/login@v3
