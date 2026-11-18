@@ -4,8 +4,10 @@ using 'main.bicep'
 var name = 'josip'
 
 param planName = 'asp-waypoint-${name}'
-param planSku = 'B1'
+param planSku = 'B2'
 param appName = 'app-waypoint-${name}'
 param linuxFxVersion = 'NODE|24-lts'
 
 param registryName = 'crwaypoint${name}'
+
+param workspaceName = 'log-waypoint-${name}'
