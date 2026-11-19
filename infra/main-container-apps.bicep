@@ -1,19 +1,8 @@
 @description('Region. The same as the resource group, unless you give another.')
 param location string = resourceGroup().location
 
-
-
-@description('Name of the container registry. Letters and digits only, unique in all of Azure.')
+@description('Name of the container registry.')
 param registryName string
-
-@description('Name of the Log Analytics workspace.')
-param workspaceName string
-
-@description('Name of the action group that gets the alerts.')
-param actionGroupName string
-
-@description('Where alerts are sent.')
-param alertEmail string
 
 @description('Name of the identity the container app pulls its image with.')
 param pullIdentityName string
@@ -21,13 +10,13 @@ param pullIdentityName string
 @description('Name of the Container Apps environment.')
 param environmentName string
 
-@description('Name of the container app. At most 32 characters.')
+@description('Name of the container app.')
 param containerAppName string
 
 @description('The image tag: the commit the image was built from.')
 param imageTag string
 
-@description('Region for Container Apps: the same as the rest, unless that region has no room.')
+@description('Region for Container Apps.')
 param containerAppsLocation string = location
 
 module containerRegistry 'modules/container-registry.bicep' = {

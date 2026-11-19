@@ -60,7 +60,7 @@ resource highErrorRate 'Microsoft.Insights/scheduledQueryRules@2023-12-01' = {
     actions: {
       actionGroups: [
         actionGroup.id
-      ]
+        ]
     }
   }
 }
