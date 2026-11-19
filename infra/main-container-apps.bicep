@@ -38,26 +38,6 @@ module containerRegistry 'modules/container-registry.bicep' = {
   }
 }
 
-module logAnalytics 'modules/log-analytics.bicep' = {
-  name: 'log-analytics'
-  params: {
-    location: location
-    workspaceName: workspaceName
-  }
-}
-
-
-
-module alerts 'modules/alerts.bicep' = {
-  name: 'alerts'
-  params: {
-    location: location
-    workspaceId: logAnalytics.outputs.workspaceId
-    actionGroupName: actionGroupName
-    alertEmail: alertEmail
-  }
-}
-
 module pullIdentity 'modules/pull-identity.bicep' = {
   name: 'pull-identity'
   params: {
