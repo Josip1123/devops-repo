@@ -3,4 +3,4 @@
 Links to documents:
 
 [Runbook](docs/runbook.md)
-[Runbook](docs/incident-repport.md)
+[Incident Report](docs/incident-report.md)
