@@ -2,7 +2,9 @@
 
 Waypoint, a small URL-shortening application in this project, is hosted on Azure. It runs in the Azure Container Apps `app-waypoint-josip` in resource group `JosipTanfara`.
 
-https://app-waypoint-josip.azurewebsites.net
+Secrets check completed manually and via local instance of Gitleaks
+
+https://ca-waypoint-josip.<random-string>.swedencentral.azurecontainerapps.io
 
 ## Deploy
 
@@ -17,6 +19,8 @@ If the build fails and a rollback is needed, navigate to the Actions menu on Git
 If the rollback worked, `/health` should show the previous (working) version.
 
 ## Logs
+
+Logging was implemented in earlier version of the application (web app version) in the container app version the logging is not yet implemented
 
 Azure Portal: the App Service in Log Stream.
 
