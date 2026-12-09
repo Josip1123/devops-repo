@@ -32,7 +32,7 @@ After comparing the changes and reviewing the Git diff, some of the evidence in 
 
 After manual checks and further corrections, the pipeline ran successfully.
 
-The root cause could not be determined from the log data alone.
+The root cause could not be determined from the log data alone a manual control was needed to correctly identify the problem.
 
 ## What I am doing about it
 
