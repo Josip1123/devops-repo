@@ -34,6 +34,8 @@ After manual checks and further corrections, the pipeline ran successfully.
 
 The root cause could not be determined from the log data alone a manual control was needed to correctly identify the problem.
 
+The Container Apps deployment failed because its Bicep template and parameter file did not agree.
+
 ## What I am doing about it
 
 - Removing unnecessary alert parameters and files.
