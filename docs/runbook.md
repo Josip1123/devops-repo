@@ -20,9 +20,9 @@ If the rollback worked, `/health` should show the previous (working) version.
 
 ## Logs
 
-Logging was implemented in earlier version of the application (web app version) in the container app version the logging is not yet implemented
+Waypoint writes startup messages and one line per request to the container console, for example `GET /health 200`.
 
-Azure Portal: the App Service in Log Stream.
+In Azure Portal, open the Container App `ca-waypoint-josip`, select **Monitoring → Log stream → Console**, and choose the active revision.
 
 ## Last tested
 
