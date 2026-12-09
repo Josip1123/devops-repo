@@ -18,6 +18,8 @@ If the build fails and a rollback is needed, navigate to the Actions menu on Git
 
 If the rollback worked, `/health` should show the previous (working) version.
 
+Rollback was performed on Azure Webb-App version of the application during the development.
+
 ## Logs
 
 Waypoint writes startup messages and one line per request to the container console, for example `GET /health 200`.
