@@ -1,10 +1,10 @@
 # Runbook
 
-Waypoint, a small URL-shortening application in this project, is hosted on Azure. It runs in the Azure Container Apps `app-waypoint-josip` in resource group `JosipTanfara`.
+Waypoint, a small URL-shortening application in this project, is hosted on Azure. It runs in the Azure Container Apps `ca-waypoint-josip` in resource group `JosipTanfara`.
 
 Secrets check completed manually and via local instance of Gitleaks
 
-https://ca-waypoint-josip.<random-string>.swedencentral.azurecontainerapps.io
+https://ca-waypoint-josip.random-string.swedencentral.azurecontainerapps.io
 
 ## Deploy
 
